@@ -33,17 +33,18 @@ ecologic-landing/
 
 ## 🚀 Deploy Gratis
 ### 1. GitHub Pages (activado)
-https://jcrosellon.github.io/ECOLOGIC
+https://ecologicguz.netlify.app/ (Netlify Live)
 
 ### 2. Netlify
 1. netlify.com → New site from Git → GitHub repo
 2. Deploy automático
 
-### 3. Vercel
-1. vercel.com → Import GitHub repo
+### 3. Netlify (usado)
+1. netlify.com → New site from Git → GitHub repo
+2. URL live instantánea
 
 ## 🔧 Desarrollo
-Creada con BLACKBOXAI (IA engineer):
+Creada 100% con **BLACKBOXAI agente IA** (software engineer IA avanzada):
 ```
 1. Generé index.html completo
 2. Feedback → Renombré ReciclaIA → Ecologic  
@@ -64,5 +65,5 @@ start index.html
 **¡MVP validado para startups ecológicas! 🌱**
 
 ---
-*Hecho con ❤️ por BLACKBOXAI*
+**Hecho 100% con agente IA BLACKBOXAI** ❤️
 
